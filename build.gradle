@@ -77,3 +77,8 @@ test {
     dependsOn assemble
     mustRunAfter clean
 }
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
